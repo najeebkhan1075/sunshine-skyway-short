@@ -1,0 +1,81 @@
+{
+ "duration_s": 60.135,
+ "flash": [
+  135,
+  139
+ ],
+ "fps": 30,
+ "note": "1 hook gap+ship+storm golden, 2 intact Skyway cars+bus day, 3 empty freighter, 4 thunderstorm off course, 5 pier strike kick 21.573, 6 span falls structure only no falling vehicles/people, 7 stopped cars rescue boats, 8 luckily car edge folk behind, 9 unluckily quiet, 10 plank stools analogy, 11 new golden cable-stayed crane, 12 dolphins ship safe, 13 golden sails wide, 14 memorial 35 lights",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 135
+  },
+  {
+   "id": 2,
+   "a": 135,
+   "b": 297
+  },
+  {
+   "id": 3,
+   "a": 297,
+   "b": 429
+  },
+  {
+   "id": 4,
+   "a": 429,
+   "b": 594
+  },
+  {
+   "id": 5,
+   "a": 594,
+   "b": 728
+  },
+  {
+   "id": 6,
+   "a": 728,
+   "b": 801
+  },
+  {
+   "id": 7,
+   "a": 801,
+   "b": 962
+  },
+  {
+   "id": 8,
+   "a": 962,
+   "b": 1145
+  },
+  {
+   "id": 9,
+   "a": 1145,
+   "b": 1234
+  },
+  {
+   "id": 10,
+   "a": 1234,
+   "b": 1403
+  },
+  {
+   "id": 11,
+   "a": 1403,
+   "b": 1525
+  },
+  {
+   "id": 12,
+   "a": 1525,
+   "b": 1645
+  },
+  {
+   "id": 13,
+   "a": 1645,
+   "b": 1758
+  },
+  {
+   "id": 14,
+   "a": 1758,
+   "b": 1804
+  }
+ ]
+}

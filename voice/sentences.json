@@ -1,0 +1,98 @@
+{
+ "full_duration": 60.135292,
+ "sentence_sum_raw": 61.107167000000004,
+ "scale": 0.9840955644368196,
+ "sentences": [
+  {
+   "sentence": "One empty freighter, pushed sideways by a storm, knocked a bridge span into Tampa Bay.",
+   "start": 0.0,
+   "end": 4.507,
+   "duration": 4.507,
+   "words": 15
+  },
+  {
+   "sentence": "On the morning of May ninth, nineteen eighty, the Sunshine Skyway carried cars high across the bay in Florida.",
+   "start": 4.507,
+   "end": 9.889,
+   "duration": 5.382,
+   "words": 19
+  },
+  {
+   "sentence": "Below, the freighter Summit Venture was heading for Tampa, empty and riding high in the water.",
+   "start": 9.889,
+   "end": 14.308,
+   "duration": 4.419,
+   "words": 16
+  },
+  {
+   "sentence": "Then a violent thunderstorm struck, with blinding rain and winds strong enough to shove the huge ship off course.",
+   "start": 14.308,
+   "end": 19.806,
+   "duration": 5.498,
+   "words": 19
+  },
+  {
+   "sentence": "At about half past seven, its bow smashed into a support pier of the southbound bridge.",
+   "start": 19.806,
+   "end": 24.255,
+   "duration": 4.449,
+   "words": 16
+  },
+  {
+   "sentence": "Twelve hundred feet of roadway fell into the bay.",
+   "start": 24.255,
+   "end": 26.692,
+   "duration": 2.437,
+   "words": 9
+  },
+  {
+   "sentence": "Six cars, a pickup truck, and a Greyhound bus were lost, and thirty-five people died, twenty-six of them aboard the bus.",
+   "start": 26.692,
+   "end": 32.073,
+   "duration": 5.382,
+   "words": 21
+  },
+  {
+   "sentence": "Luckily, one driver braked just fourteen inches from the broken edge, and the only person who fell and survived was pulled from the water.",
+   "start": 32.073,
+   "end": 38.155,
+   "duration": 6.081,
+   "words": 24
+  },
+  {
+   "sentence": "Unluckily, thirty-five people never came home that morning.",
+   "start": 38.155,
+   "end": 41.145,
+   "duration": 2.991,
+   "words": 8
+  },
+  {
+   "sentence": "Think of a long plank resting on two stools.",
+   "start": 41.145,
+   "end": 43.699,
+   "duration": 2.553,
+   "words": 9
+  },
+  {
+   "sentence": "Knock one stool away, and nothing holds that end of the plank up.",
+   "start": 43.699,
+   "end": 46.777,
+   "duration": 3.078,
+   "words": 13
+  },
+  {
+   "sentence": "Florida replaced the bridge with a higher, golden cable-stayed span, opened in nineteen eighty-seven, with a wider channel and great concrete dolphins guarding its piers.",
+   "start": 46.777,
+   "end": 54.841,
+   "duration": 8.064,
+   "words": 25
+  },
+  {
+   "sentence": "Today its golden sails rise over Tampa Bay, beautiful, and forever a memorial to the thirty-five.",
+   "start": 54.841,
+   "end": 60.135,
+   "duration": 5.294,
+   "words": 16
+  }
+ ]
+}

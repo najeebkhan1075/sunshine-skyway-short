@@ -1,0 +1,1052 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.181
+ },
+ {
+  "word": "empty",
+  "start": 0.221,
+  "end": 0.494
+ },
+ {
+  "word": "freighter,",
+  "start": 0.534,
+  "end": 1.033
+ },
+ {
+  "word": "pushed",
+  "start": 1.073,
+  "end": 1.39
+ },
+ {
+  "word": "sideways",
+  "start": 1.43,
+  "end": 1.839
+ },
+ {
+  "word": "by",
+  "start": 1.879,
+  "end": 2.015
+ },
+ {
+  "word": "a",
+  "start": 2.055,
+  "end": 2.145
+ },
+ {
+  "word": "storm,",
+  "start": 2.185,
+  "end": 2.503
+ },
+ {
+  "word": "knocked",
+  "start": 2.543,
+  "end": 2.906
+ },
+ {
+  "word": "a",
+  "start": 2.946,
+  "end": 3.037
+ },
+ {
+  "word": "bridge",
+  "start": 3.077,
+  "end": 3.394
+ },
+ {
+  "word": "span",
+  "start": 3.434,
+  "end": 3.661
+ },
+ {
+  "word": "into",
+  "start": 3.701,
+  "end": 3.928
+ },
+ {
+  "word": "Tampa",
+  "start": 3.968,
+  "end": 4.24
+ },
+ {
+  "word": "Bay.",
+  "start": 4.28,
+  "end": 4.507
+ },
+ {
+  "word": "On",
+  "start": 4.507,
+  "end": 4.633
+ },
+ {
+  "word": "the",
+  "start": 4.673,
+  "end": 4.841
+ },
+ {
+  "word": "morning",
+  "start": 4.881,
+  "end": 5.217
+ },
+ {
+  "word": "of",
+  "start": 5.257,
+  "end": 5.383
+ },
+ {
+  "word": "May",
+  "start": 5.423,
+  "end": 5.591
+ },
+ {
+  "word": "ninth,",
+  "start": 5.631,
+  "end": 5.925
+ },
+ {
+  "word": "nineteen",
+  "start": 5.965,
+  "end": 6.343
+ },
+ {
+  "word": "eighty,",
+  "start": 6.383,
+  "end": 6.719
+ },
+ {
+  "word": "the",
+  "start": 6.759,
+  "end": 6.927
+ },
+ {
+  "word": "Sunshine",
+  "start": 6.967,
+  "end": 7.345
+ },
+ {
+  "word": "Skyway",
+  "start": 7.385,
+  "end": 7.679
+ },
+ {
+  "word": "carried",
+  "start": 7.719,
+  "end": 8.055
+ },
+ {
+  "word": "cars",
+  "start": 8.095,
+  "end": 8.305
+ },
+ {
+  "word": "high",
+  "start": 8.345,
+  "end": 8.555
+ },
+ {
+  "word": "across",
+  "start": 8.595,
+  "end": 8.889
+ },
+ {
+  "word": "the",
+  "start": 8.929,
+  "end": 9.097
+ },
+ {
+  "word": "bay",
+  "start": 9.137,
+  "end": 9.305
+ },
+ {
+  "word": "in",
+  "start": 9.345,
+  "end": 9.471
+ },
+ {
+  "word": "Florida.",
+  "start": 9.511,
+  "end": 9.889
+ },
+ {
+  "word": "Below,",
+  "start": 9.889,
+  "end": 10.17
+ },
+ {
+  "word": "the",
+  "start": 10.21,
+  "end": 10.371
+ },
+ {
+  "word": "freighter",
+  "start": 10.411,
+  "end": 10.813
+ },
+ {
+  "word": "Summit",
+  "start": 10.853,
+  "end": 11.134
+ },
+ {
+  "word": "Venture",
+  "start": 11.174,
+  "end": 11.496
+ },
+ {
+  "word": "was",
+  "start": 11.536,
+  "end": 11.697
+ },
+ {
+  "word": "heading",
+  "start": 11.737,
+  "end": 12.058
+ },
+ {
+  "word": "for",
+  "start": 12.098,
+  "end": 12.259
+ },
+ {
+  "word": "Tampa,",
+  "start": 12.299,
+  "end": 12.581
+ },
+ {
+  "word": "empty",
+  "start": 12.621,
+  "end": 12.862
+ },
+ {
+  "word": "and",
+  "start": 12.902,
+  "end": 13.063
+ },
+ {
+  "word": "riding",
+  "start": 13.103,
+  "end": 13.384
+ },
+ {
+  "word": "high",
+  "start": 13.424,
+  "end": 13.625
+ },
+ {
+  "word": "in",
+  "start": 13.665,
+  "end": 13.786
+ },
+ {
+  "word": "the",
+  "start": 13.826,
+  "end": 13.987
+ },
+ {
+  "word": "water.",
+  "start": 14.027,
+  "end": 14.308
+ },
+ {
+  "word": "Then",
+  "start": 14.308,
+  "end": 14.518
+ },
+ {
+  "word": "a",
+  "start": 14.558,
+  "end": 14.641
+ },
+ {
+  "word": "violent",
+  "start": 14.681,
+  "end": 15.017
+ },
+ {
+  "word": "thunderstorm",
+  "start": 15.057,
+  "end": 15.602
+ },
+ {
+  "word": "struck,",
+  "start": 15.642,
+  "end": 15.977
+ },
+ {
+  "word": "with",
+  "start": 16.017,
+  "end": 16.227
+ },
+ {
+  "word": "blinding",
+  "start": 16.267,
+  "end": 16.644
+ },
+ {
+  "word": "rain",
+  "start": 16.684,
+  "end": 16.893
+ },
+ {
+  "word": "and",
+  "start": 16.933,
+  "end": 17.101
+ },
+ {
+  "word": "winds",
+  "start": 17.141,
+  "end": 17.392
+ },
+ {
+  "word": "strong",
+  "start": 17.432,
+  "end": 17.726
+ },
+ {
+  "word": "enough",
+  "start": 17.766,
+  "end": 18.059
+ },
+ {
+  "word": "to",
+  "start": 18.099,
+  "end": 18.225
+ },
+ {
+  "word": "shove",
+  "start": 18.265,
+  "end": 18.517
+ },
+ {
+  "word": "the",
+  "start": 18.557,
+  "end": 18.724
+ },
+ {
+  "word": "huge",
+  "start": 18.764,
+  "end": 18.974
+ },
+ {
+  "word": "ship",
+  "start": 19.014,
+  "end": 19.223
+ },
+ {
+  "word": "off",
+  "start": 19.263,
+  "end": 19.431
+ },
+ {
+  "word": "course.",
+  "start": 19.471,
+  "end": 19.806
+ },
+ {
+  "word": "At",
+  "start": 19.806,
+  "end": 19.938
+ },
+ {
+  "word": "about",
+  "start": 19.978,
+  "end": 20.24
+ },
+ {
+  "word": "half",
+  "start": 20.28,
+  "end": 20.499
+ },
+ {
+  "word": "past",
+  "start": 20.539,
+  "end": 20.757
+ },
+ {
+  "word": "seven,",
+  "start": 20.797,
+  "end": 21.103
+ },
+ {
+  "word": "its",
+  "start": 21.143,
+  "end": 21.318
+ },
+ {
+  "word": "bow",
+  "start": 21.358,
+  "end": 21.533
+ },
+ {
+  "word": "smashed",
+  "start": 21.573,
+  "end": 21.923
+ },
+ {
+  "word": "into",
+  "start": 21.963,
+  "end": 22.182
+ },
+ {
+  "word": "a",
+  "start": 22.222,
+  "end": 22.309
+ },
+ {
+  "word": "support",
+  "start": 22.349,
+  "end": 22.699
+ },
+ {
+  "word": "pier",
+  "start": 22.739,
+  "end": 22.958
+ },
+ {
+  "word": "of",
+  "start": 22.998,
+  "end": 23.129
+ },
+ {
+  "word": "the",
+  "start": 23.169,
+  "end": 23.344
+ },
+ {
+  "word": "southbound",
+  "start": 23.384,
+  "end": 23.865
+ },
+ {
+  "word": "bridge.",
+  "start": 23.905,
+  "end": 24.255
+ },
+ {
+  "word": "Twelve",
+  "start": 24.255,
+  "end": 24.551
+ },
+ {
+  "word": "hundred",
+  "start": 24.591,
+  "end": 24.93
+ },
+ {
+  "word": "feet",
+  "start": 24.97,
+  "end": 25.182
+ },
+ {
+  "word": "of",
+  "start": 25.222,
+  "end": 25.349
+ },
+ {
+  "word": "roadway",
+  "start": 25.389,
+  "end": 25.727
+ },
+ {
+  "word": "fell",
+  "start": 25.767,
+  "end": 25.979
+ },
+ {
+  "word": "into",
+  "start": 26.019,
+  "end": 26.231
+ },
+ {
+  "word": "the",
+  "start": 26.271,
+  "end": 26.44
+ },
+ {
+  "word": "bay.",
+  "start": 26.48,
+  "end": 26.692
+ },
+ {
+  "word": "Six",
+  "start": 26.692,
+  "end": 26.843
+ },
+ {
+  "word": "cars,",
+  "start": 26.883,
+  "end": 27.11
+ },
+ {
+  "word": "a",
+  "start": 27.15,
+  "end": 27.226
+ },
+ {
+  "word": "pickup",
+  "start": 27.266,
+  "end": 27.531
+ },
+ {
+  "word": "truck,",
+  "start": 27.571,
+  "end": 27.836
+ },
+ {
+  "word": "and",
+  "start": 27.876,
+  "end": 28.028
+ },
+ {
+  "word": "a",
+  "start": 28.068,
+  "end": 28.143
+ },
+ {
+  "word": "Greyhound",
+  "start": 28.183,
+  "end": 28.562
+ },
+ {
+  "word": "bus",
+  "start": 28.602,
+  "end": 28.753
+ },
+ {
+  "word": "were",
+  "start": 28.793,
+  "end": 28.983
+ },
+ {
+  "word": "lost,",
+  "start": 29.023,
+  "end": 29.25
+ },
+ {
+  "word": "and",
+  "start": 29.29,
+  "end": 29.441
+ },
+ {
+  "word": "thirty-five",
+  "start": 29.481,
+  "end": 29.936
+ },
+ {
+  "word": "people",
+  "start": 29.976,
+  "end": 30.241
+ },
+ {
+  "word": "died,",
+  "start": 30.281,
+  "end": 30.508
+ },
+ {
+  "word": "twenty-six",
+  "start": 30.548,
+  "end": 30.964
+ },
+ {
+  "word": "of",
+  "start": 31.004,
+  "end": 31.118
+ },
+ {
+  "word": "them",
+  "start": 31.158,
+  "end": 31.347
+ },
+ {
+  "word": "aboard",
+  "start": 31.387,
+  "end": 31.652
+ },
+ {
+  "word": "the",
+  "start": 31.692,
+  "end": 31.844
+ },
+ {
+  "word": "bus.",
+  "start": 31.884,
+  "end": 32.073
+ },
+ {
+  "word": "Luckily,",
+  "start": 32.073,
+  "end": 32.407
+ },
+ {
+  "word": "one",
+  "start": 32.447,
+  "end": 32.596
+ },
+ {
+  "word": "driver",
+  "start": 32.636,
+  "end": 32.896
+ },
+ {
+  "word": "braked",
+  "start": 32.936,
+  "end": 33.196
+ },
+ {
+  "word": "just",
+  "start": 33.236,
+  "end": 33.421
+ },
+ {
+  "word": "fourteen",
+  "start": 33.461,
+  "end": 33.796
+ },
+ {
+  "word": "inches",
+  "start": 33.836,
+  "end": 34.096
+ },
+ {
+  "word": "from",
+  "start": 34.136,
+  "end": 34.321
+ },
+ {
+  "word": "the",
+  "start": 34.361,
+  "end": 34.51
+ },
+ {
+  "word": "broken",
+  "start": 34.55,
+  "end": 34.81
+ },
+ {
+  "word": "edge,",
+  "start": 34.85,
+  "end": 35.073
+ },
+ {
+  "word": "and",
+  "start": 35.113,
+  "end": 35.261
+ },
+ {
+  "word": "the",
+  "start": 35.301,
+  "end": 35.45
+ },
+ {
+  "word": "only",
+  "start": 35.49,
+  "end": 35.675
+ },
+ {
+  "word": "person",
+  "start": 35.715,
+  "end": 35.975
+ },
+ {
+  "word": "who",
+  "start": 36.015,
+  "end": 36.164
+ },
+ {
+  "word": "fell",
+  "start": 36.204,
+  "end": 36.389
+ },
+ {
+  "word": "and",
+  "start": 36.429,
+  "end": 36.578
+ },
+ {
+  "word": "survived",
+  "start": 36.618,
+  "end": 36.952
+ },
+ {
+  "word": "was",
+  "start": 36.992,
+  "end": 37.141
+ },
+ {
+  "word": "pulled",
+  "start": 37.181,
+  "end": 37.441
+ },
+ {
+  "word": "from",
+  "start": 37.481,
+  "end": 37.666
+ },
+ {
+  "word": "the",
+  "start": 37.706,
+  "end": 37.855
+ },
+ {
+  "word": "water.",
+  "start": 37.895,
+  "end": 38.155
+ },
+ {
+  "word": "Unluckily,",
+  "start": 38.155,
+  "end": 38.652
+ },
+ {
+  "word": "thirty-five",
+  "start": 38.692,
+  "end": 39.234
+ },
+ {
+  "word": "people",
+  "start": 39.274,
+  "end": 39.59
+ },
+ {
+  "word": "never",
+  "start": 39.63,
+  "end": 39.901
+ },
+ {
+  "word": "came",
+  "start": 39.941,
+  "end": 40.167
+ },
+ {
+  "word": "home",
+  "start": 40.207,
+  "end": 40.433
+ },
+ {
+  "word": "that",
+  "start": 40.473,
+  "end": 40.699
+ },
+ {
+  "word": "morning.",
+  "start": 40.739,
+  "end": 41.145
+ },
+ {
+  "word": "Think",
+  "start": 41.145,
+  "end": 41.443
+ },
+ {
+  "word": "of",
+  "start": 41.483,
+  "end": 41.632
+ },
+ {
+  "word": "a",
+  "start": 41.672,
+  "end": 41.771
+ },
+ {
+  "word": "long",
+  "start": 41.811,
+  "end": 42.059
+ },
+ {
+  "word": "plank",
+  "start": 42.099,
+  "end": 42.397
+ },
+ {
+  "word": "resting",
+  "start": 42.437,
+  "end": 42.834
+ },
+ {
+  "word": "on",
+  "start": 42.874,
+  "end": 43.023
+ },
+ {
+  "word": "two",
+  "start": 43.063,
+  "end": 43.262
+ },
+ {
+  "word": "stools.",
+  "start": 43.302,
+  "end": 43.699
+ },
+ {
+  "word": "Knock",
+  "start": 43.699,
+  "end": 43.935
+ },
+ {
+  "word": "one",
+  "start": 43.975,
+  "end": 44.132
+ },
+ {
+  "word": "stool",
+  "start": 44.172,
+  "end": 44.409
+ },
+ {
+  "word": "away,",
+  "start": 44.449,
+  "end": 44.685
+ },
+ {
+  "word": "and",
+  "start": 44.725,
+  "end": 44.882
+ },
+ {
+  "word": "nothing",
+  "start": 44.922,
+  "end": 45.237
+ },
+ {
+  "word": "holds",
+  "start": 45.277,
+  "end": 45.513
+ },
+ {
+  "word": "that",
+  "start": 45.553,
+  "end": 45.75
+ },
+ {
+  "word": "end",
+  "start": 45.79,
+  "end": 45.948
+ },
+ {
+  "word": "of",
+  "start": 45.988,
+  "end": 46.106
+ },
+ {
+  "word": "the",
+  "start": 46.146,
+  "end": 46.303
+ },
+ {
+  "word": "plank",
+  "start": 46.343,
+  "end": 46.579
+ },
+ {
+  "word": "up.",
+  "start": 46.619,
+  "end": 46.777
+ },
+ {
+  "word": "Florida",
+  "start": 46.777,
+  "end": 47.109
+ },
+ {
+  "word": "replaced",
+  "start": 47.149,
+  "end": 47.523
+ },
+ {
+  "word": "the",
+  "start": 47.563,
+  "end": 47.729
+ },
+ {
+  "word": "bridge",
+  "start": 47.769,
+  "end": 48.06
+ },
+ {
+  "word": "with",
+  "start": 48.1,
+  "end": 48.308
+ },
+ {
+  "word": "a",
+  "start": 48.348,
+  "end": 48.431
+ },
+ {
+  "word": "higher,",
+  "start": 48.471,
+  "end": 48.803
+ },
+ {
+  "word": "golden",
+  "start": 48.843,
+  "end": 49.134
+ },
+ {
+  "word": "cable-stayed",
+  "start": 49.174,
+  "end": 49.714
+ },
+ {
+  "word": "span,",
+  "start": 49.754,
+  "end": 50.003
+ },
+ {
+  "word": "opened",
+  "start": 50.043,
+  "end": 50.334
+ },
+ {
+  "word": "in",
+  "start": 50.374,
+  "end": 50.499
+ },
+ {
+  "word": "nineteen",
+  "start": 50.539,
+  "end": 50.913
+ },
+ {
+  "word": "eighty-seven,",
+  "start": 50.953,
+  "end": 51.534
+ },
+ {
+  "word": "with",
+  "start": 51.574,
+  "end": 51.782
+ },
+ {
+  "word": "a",
+  "start": 51.822,
+  "end": 51.905
+ },
+ {
+  "word": "wider",
+  "start": 51.945,
+  "end": 52.195
+ },
+ {
+  "word": "channel",
+  "start": 52.235,
+  "end": 52.567
+ },
+ {
+  "word": "and",
+  "start": 52.607,
+  "end": 52.773
+ },
+ {
+  "word": "great",
+  "start": 52.813,
+  "end": 53.062
+ },
+ {
+  "word": "concrete",
+  "start": 53.102,
+  "end": 53.476
+ },
+ {
+  "word": "dolphins",
+  "start": 53.516,
+  "end": 53.89
+ },
+ {
+  "word": "guarding",
+  "start": 53.93,
+  "end": 54.304
+ },
+ {
+  "word": "its",
+  "start": 54.344,
+  "end": 54.51
+ },
+ {
+  "word": "piers.",
+  "start": 54.55,
+  "end": 54.841
+ },
+ {
+  "word": "Today",
+  "start": 54.841,
+  "end": 55.129
+ },
+ {
+  "word": "its",
+  "start": 55.169,
+  "end": 55.36
+ },
+ {
+  "word": "golden",
+  "start": 55.4,
+  "end": 55.735
+ },
+ {
+  "word": "sails",
+  "start": 55.775,
+  "end": 56.063
+ },
+ {
+  "word": "rise",
+  "start": 56.103,
+  "end": 56.342
+ },
+ {
+  "word": "over",
+  "start": 56.382,
+  "end": 56.622
+ },
+ {
+  "word": "Tampa",
+  "start": 56.662,
+  "end": 56.949
+ },
+ {
+  "word": "Bay,",
+  "start": 56.989,
+  "end": 57.229
+ },
+ {
+  "word": "beautiful,",
+  "start": 57.269,
+  "end": 57.796
+ },
+ {
+  "word": "and",
+  "start": 57.836,
+  "end": 58.027
+ },
+ {
+  "word": "forever",
+  "start": 58.067,
+  "end": 58.45
+ },
+ {
+  "word": "a",
+  "start": 58.49,
+  "end": 58.586
+ },
+ {
+  "word": "memorial",
+  "start": 58.626,
+  "end": 59.057
+ },
+ {
+  "word": "to",
+  "start": 59.097,
+  "end": 59.241
+ },
+ {
+  "word": "the",
+  "start": 59.281,
+  "end": 59.473
+ },
+ {
+  "word": "thirty-five.",
+  "start": 59.513,
+  "end": 60.135
+ }
+]
